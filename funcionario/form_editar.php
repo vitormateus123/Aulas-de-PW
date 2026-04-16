@@ -14,6 +14,8 @@
         ?>
 
         <form action="atualizar.php" method="POST">
+            <input type="hidden" name="id" value="<?php echo $linha['id']; ?>"> 
+            <!-- input hidden é invisível, vamos usar para o ID -->
 
             <div class="mb-3">
                 <label class="form-label">Nome</label>
