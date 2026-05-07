@@ -26,6 +26,13 @@
             <li><a class="dropdown-item" href="/aula3/funcionario/form_novo.php">Cadastrar</a></li>
             <li><a class="dropdown-item" href="/aula3/funcionario/listar.php">Listar</a></li>
           </ul>
+          <ul>
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Produto
+          </a>
+            <li><a class="dropdown-item" href="/aula3/funcionario/form_novo.php">Cadastrar</a></li>
+            <li><a class="dropdown-item" href="/aula3/funcionario/listar.php">Listar</a></li>
+          </ul>   
         </li>
       </ul>
     </div>
